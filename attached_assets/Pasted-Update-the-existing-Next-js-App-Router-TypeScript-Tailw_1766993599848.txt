@@ -1,0 +1,114 @@
+Update the existing Next.js (App Router) + TypeScript + Tailwind + Framer Motion + Recharts landing page for “UX Designer Co.”.
+
+DO NOT change the overall Stripe-inspired design, layout quality, animations, chart, or simulator. Keep everything premium and minimal.
+
+LINK DESTINATIONS (IMPORTANT)
+- Sales & package enquiries → Telegram bot
+  https://t.me/UXDesignerBot
+- Renewal requests → WhatsApp with auto message
+  https://wa.me/6598890336?text=I%20would%20like%20to%20renew%20my%20UX%20Page%20Domain
+- Minor change requests → WhatsApp with auto message
+  https://wa.me/6598890336?text=I%20would%20like%20to%20request%20a%20minor%20change%20for%20my%20UX%20Page
+
+EXISTING PACKAGES (keep unchanged)
+1) One-Page Funnel UX Design — USD $980
+2) UX-First Telegram Bot Funnel — USD $2,500
+3) Funnel Page + Telegram Bot System — USD $3,800
+
+CTA RULES (STRICT)
+- All package/sales/recommendation CTAs must link to https://t.me/UXDesignerBot
+- All renewal CTAs must link to the renewal WhatsApp auto-message link
+- All minor change CTAs must link to the minor change WhatsApp auto-message link
+- Open external links in new tabs with rel="noopener noreferrer"
+
+------------------------------------------------
+CHANGE 1: BUTTON LABELS (REMOVE THE WORD “WHATSAPP”)
+------------------------------------------------
+In the “Annual Renewal & Changes” section:
+- Renewal button label must be exactly: “Request renewal →”
+- Minor change button label must be exactly: “Request a change →”
+Do NOT include the word “WhatsApp” anywhere in these button labels.
+(Buttons still link to WhatsApp URLs.)
+
+------------------------------------------------
+CHANGE 2: Annual Renewal & Changes SECTION (keep it where it is)
+------------------------------------------------
+Keep the section after Packages and before Results, Stripe-like two-card layout, hover glow, Framer Motion reveal, responsive.
+
+Section title: “Annual Renewal & Changes”
+
+CARD A
+Title: “Annual Renewal & Overhaul”
+Price: “USD $480 / year”
+Short description: “A once-yearly reset to keep everything current and owned.”
+Includes:
+- Domain renewal (1 domain)
+- Hosting + SSL continuity (12 months)
+- One planned site overhaul (once per year):
+  • content refresh
+  • section reordering
+  • visual cleanup
+  • mobile optimization check
+- Performance + broken link check
+- Final QA pass
+Note (small text):
+“The overhaul is delivered as one planned update, not spread throughout the year.”
+CTA:
+Label: “Request renewal →”
+Link: https://wa.me/6598890336?text=I%20would%20like%20to%20renew%20my%20UX%20Page%20Domain
+
+CARD B
+Title: “Minor Changes (As Needed)”
+Price: “USD $80 per request”
+Short description: “For small updates outside the annual overhaul. Batch requests encouraged.”
+Includes:
+- 1–2 small edits per request
+- Text edits, button link updates, image swaps
+- Same-layout content replacements
+- Typical turnaround: 3–5 business days
+Note (small text):
+“Requests submitted together count as one change.”
+CTA:
+Label: “Request a change →”
+Link: https://wa.me/6598890336?text=I%20would%20like%20to%20request%20a%20minor%20change%20for%20my%20UX%20Page
+
+Centered microcopy under cards:
+“No unlimited edits. No retainers. Clear scope, billed only when changes are requested.”
+
+------------------------------------------------
+CHANGE 3: FAQ UPDATES (keep accordion + animations)
+------------------------------------------------
+Ensure these are included (6–8 total FAQs max):
+
+Q: “Do you offer ongoing support or unlimited edits?”
+A: “No. I work on a project and renewal basis. There are no retainers or unlimited edits.”
+
+Q: “What’s included in the annual renewal?”
+A: “Domain renewal, hosting + SSL continuity, and one structured site overhaul delivered once per year.”
+
+Q: “What if I need small changes during the year?”
+A: “Minor updates are billed per request at USD $80. Requests submitted together count as one change.”
+
+Q: “Does the annual overhaul include new pages or redesigns?”
+A: “No. The overhaul refreshes existing structure only. New pages or features are quoted separately.”
+
+Keep other existing relevant FAQs concise (timeline, bilingual bot, works without ads).
+
+------------------------------------------------
+CHANGE 4: NAVIGATION + SMOOTH SCROLL
+------------------------------------------------
+- Add “Renewal & Changes” to the top nav and smooth-scroll to this section.
+- Keep “See packages” smooth-scrolling to pricing.
+
+------------------------------------------------
+CODE REQUIREMENTS
+------------------------------------------------
+- Keep clean component structure (e.g., components/RenewalAndChanges.tsx)
+- No missing imports
+- Maintain consistent spacing, typography, and motion
+- Ensure mobile responsiveness (cards stack on small screens)
+
+DELIVERABLE
+Return updated code (or full updated files). Run instructions unchanged:
+npm install
+npm run dev

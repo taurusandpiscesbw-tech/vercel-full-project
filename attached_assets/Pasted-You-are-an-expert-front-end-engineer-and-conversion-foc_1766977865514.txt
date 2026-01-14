@@ -1,0 +1,147 @@
+You are an expert front-end engineer and conversion-focused web designer. Build a Stripe-inspired landing page for my service business.
+
+BRAND
+Name: UX Designer Co.
+Primary CTA destination (all CTAs): https://t.me/UXDesignerBot
+
+GOAL
+Create a high-converting, modern landing page that sells 3 packages:
+1) One-Page Funnel UX Design — USD $980
+2) UX-First Telegram Bot Funnel — USD $2,500
+3) Funnel Page + Telegram Bot System — USD $3,800
+
+STYLE (Stripe-inspired)
+- Clean, premium, minimalist, lots of whitespace
+- Subtle gradient background, soft glow accents, thin borders
+- Modern typography, crisp hierarchy, big hero headline
+- Smooth micro-interactions, tasteful motion, not “template-y”
+- Stripe-like sections: hero, logos strip, features, interactive demo, chart, pricing, testimonials, FAQ, final CTA
+
+TECH REQUIREMENTS
+- Use Next.js (App Router) + TypeScript + Tailwind CSS
+- Use Framer Motion for animations (scroll reveal, fade/slide, hover, gradient shimmer)
+- Use Recharts for an interactive chart
+- Fully responsive (mobile-first)
+- Excellent Lighthouse performance (lazy load, optimized images, minimal JS)
+- No external paid assets; use inline SVG icons
+- Include SEO meta tags + OpenGraph
+- Add a sticky top nav that becomes solid on scroll
+- Use a single-page route: app/page.tsx and create components under /components
+
+PAGE COPY (use exactly, write directly into the page)
+Hero headline: “Turn confused enquiries into qualified decisions.”
+Subheadline: “UX Designer Co. builds Stripe-clean landing pages and Telegram bot flows that filter, guide, and convert — so you spend less time answering the same questions.”
+Primary CTA label: “Open Telegram Bot”
+Secondary CTA label: “See packages”
+Hero microcopy: “Built for solo founders & small teams • Clear scope • Fast turnaround”
+NOTE: All CTA buttons link to https://t.me/UXDesignerBot (open in a new tab, rel="noopener noreferrer")
+
+SECTION STRUCTURE
+1) NAV
+- Left: UX Designer Co.
+- Right links: Packages, How it works, Simulator, Results, FAQ
+- CTA button: “Open Telegram Bot” (links to Telegram bot)
+
+2) HERO (Stripe-like)
+- Large headline + subheadline
+- Two CTA buttons (primary opens Telegram bot; secondary scrolls to pricing)
+- Right side: animated “chat + funnel” preview card (mock UI)
+- Background: subtle animated gradient + floating blurred blobs (very subtle)
+
+3) TRUST STRIP
+- Row of “Trusted by teams like…” placeholders with 6 simple grayscale logos (SVG text logos ok)
+- Small line: “Real results depend on traffic + offer. This focuses on clarity & conversion.”
+
+4) HOW IT WORKS (3 steps)
+Step 1: Clarify offer & audience
+Step 2: Design the decision path (page or bot)
+Step 3: Convert with less manual follow-up
+Each step with a small animated icon and short explanation
+
+5) INTERACTIVE SIMULATOR (important)
+Title: “Decision Path Simulator”
+- Left: toggle buttons for visitor type:
+  (A) “Just browsing”
+  (B) “Comparing options”
+  (C) “Ready to buy”
+- Right: show recommended path and why (short)
+  - A => One-Page Funnel UX Design ($980)
+  - B => UX-First Telegram Bot Funnel ($2,500)
+  - C => Funnel Page + Telegram Bot System ($3,800)
+- Animate UI transitions and highlight recommended package
+- Include a CTA under simulator: “Get recommendation in Telegram” (links to bot)
+
+6) CHART SECTION (Stripe-style data visual)
+Title: “Reduce low-quality enquiries. Increase qualified conversations.”
+- Interactive line chart with 3 lines:
+  - “Low-quality enquiries”
+  - “Qualified leads”
+  - “Time spent replying”
+- Provide sample datasets that change when user selects:
+  - Time range: 7d / 30d / 90d
+  - Scenario: “Before” vs “After”
+- Tooltip on hover
+- Smooth animated transitions when switching datasets
+- Add short caption: “Illustrative example. Your results depend on traffic + offer.”
+
+7) PACKAGES (pricing cards)
+3 cards with Stripe-like styling:
+
+Card 1: One-Page Funnel UX Design — USD $980
+- Best if: your offer is simple; people need clearer direction; conversations aren’t the main issue yet
+- Includes: landing page UX structure + section flow + copy polish + CTA hierarchy + mobile-first layout
+CTA label: “Start in Telegram” (links to bot)
+
+Card 2 (highlighted): UX-First Telegram Bot Funnel — USD $2,500
+- Best if: people DM similar questions; conversations drain your time; decisions happen inside chats
+- Includes: Telegram bot decision flow + scripts + quick replies + handoff logic + basic tracking events
+CTA label: “Start in Telegram” (links to bot)
+
+Card 3: Funnel Page + Telegram Bot System — USD $3,800
+- Best if: you already have traffic; want fewer but better enquiries; want clarity before conversations
+- Includes: funnel page + full Telegram bot system + event tracking + optimization checklist
+CTA label: “Start in Telegram” (links to bot)
+
+Under pricing: “Not sure? The bot recommends the best option in 60 seconds.”
+Button: “Open Telegram Bot” (links to bot)
+
+8) RESULTS (social proof)
+- 3 testimonial cards (realistic placeholders)
+- 3 metric chips (placeholders):
+  - “↓ 38% fewer repetitive questions”
+  - “↑ 22% more qualified leads”
+  - “↓ 6 hrs/week manual replies”
+Disclaimer: “Illustrative examples. Results vary.”
+
+9) FAQ (accordion)
+- 6 questions:
+  - “How fast can this be done?”
+  - “Do I need a funnel page if I already have a website?”
+  - “Can the Telegram bot be bilingual (English/Chinese)?”
+  - “What do you need from me to start?”
+  - “Can this work without ads?”
+  - “What happens after delivery?”
+
+10) FINAL CTA
+Headline: “Want the cleanest path to more qualified enquiries?”
+Button: “Open Telegram Bot” (links to bot)
+Secondary: “See packages” (scrolls to pricing)
+
+BEHAVIOR + LINKS
+- All CTA buttons open https://t.me/UXDesignerBot in a new tab.
+- “See packages” smooth-scrolls to pricing section.
+- Add smooth scrolling for internal nav links.
+
+ANIMATIONS (do not skip)
+- Hero: text fade-up + subtle gradient shimmer + floating blobs
+- On scroll: sections reveal smoothly (Framer Motion)
+- Pricing cards: hover lift + glow border
+- Chart: animated line draw + smooth transitions
+- Simulator: animated toggle transitions
+- Nav: background changes on scroll
+
+DELIVERABLES
+- Provide complete code for the Next.js project
+- Include clear instructions to run (npm install, npm run dev)
+- Ensure no missing imports
+- Make it premium and Stripe-like, not a generic template.

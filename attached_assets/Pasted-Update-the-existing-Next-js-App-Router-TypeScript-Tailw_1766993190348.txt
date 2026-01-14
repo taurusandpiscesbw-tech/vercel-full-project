@@ -1,0 +1,112 @@
+Update the existing Next.js (App Router) + TypeScript + Tailwind + Framer Motion + Recharts landing page for “UX Designer Co.”.
+
+DO NOT change the overall design style (Stripe-inspired), layout quality, animations, chart, or simulator. Keep everything premium and minimal.
+
+LINK DESTINATIONS (IMPORTANT)
+- Sales & package enquiries → Telegram bot
+  https://t.me/UXDesignerBot
+- Renewal & change requests → WhatsApp
+  https://wa.me/6598890336
+
+EXISTING PACKAGES (keep unchanged)
+1) One-Page Funnel UX Design — USD $980
+2) UX-First Telegram Bot Funnel — USD $2,500
+3) Funnel Page + Telegram Bot System — USD $3,800
+
+PRIMARY CTA (unchanged)
+All sales-related CTAs must link to:
+https://t.me/UXDesignerBot
+(open in new tab, rel="noopener noreferrer")
+
+------------------------------------------------
+NEW SECTION: Annual Renewal & Changes
+------------------------------------------------
+Insert this section AFTER the Packages section and BEFORE Results.
+
+Section title:
+“Annual Renewal & Changes”
+
+Design:
+- Stripe-like two-card layout
+- Subtle border glow on hover
+- Framer Motion reveal on scroll
+- Mobile-first (cards stack vertically)
+
+--------------------
+CARD A — Annual Renewal
+--------------------
+Title:
+“Annual Renewal & Overhaul”
+
+Price:
+“USD $480 / year”
+
+Short description:
+“A once-yearly reset to keep everything current and owned.”
+
+Includes:
+- Domain renewal (1 domain)
+- Hosting + SSL continuity (12 months)
+- One planned site overhaul (once per year):
+  • content refresh
+  • section reordering
+  • visual cleanup
+  • mobile optimization check
+- Performance + broken link check
+- Final QA pass
+
+Important note (small text under list):
+“The overhaul is delivered as one planned update, not spread throughout the year.”
+
+CTA button:
+Label: “Request renewal on WhatsApp”
+Link to:
+https://wa.me/6598890336
+(open in new tab)
+
+--------------------
+CARD B — Minor Changes
+--------------------
+Title:
+“Minor Changes (As Needed)”
+
+Price:
+“USD $80 per request”
+
+Short description:
+“For small updates outside the annual overhaul. Batch requests encouraged.”
+
+Includes:
+- 1–2 small edits per request
+- Text edits, button link updates, image swaps
+- Same-layout content replacements
+- Typical turnaround: 3–5 business days
+
+Important note (small text under list):
+“Requests submitted together count as one change.”
+
+CTA button:
+Label: “Request a change on WhatsApp”
+Link to:
+https://wa.me/6598890336
+(open in new tab)
+
+Centered microcopy under both cards:
+“No unlimited edits. No retainers. Clear scope, billed only when changes are requested.”
+
+------------------------------------------------
+FAQ UPDATES (edit existing accordion)
+------------------------------------------------
+Keep animations and UI. Include these questions:
+
+Q: “Do you offer ongoing support or unlimited edits?”
+A:
+“No. I work on a project and renewal basis. There are no retainers or unlimited edits.”
+
+Q: “What’s included in the annual renewal?”
+A:
+“Domain renewal, hosting + SSL continuity, and one structured site overhaul delivered once per year.”
+
+Q: “What if I need small changes during the year?”
+A:
+“Minor updates are billed per request
